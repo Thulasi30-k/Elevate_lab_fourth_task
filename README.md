@@ -23,3 +23,10 @@ Excludes OS files, IDE configs, logs, and Python virtual environments.
 
 ## Repository
 https://github.com/Thulasi30-k/Elevate_lab_fourth_task
+
+## Task Checklist
+- [x] Initialized repository and pushed to GitHub
+- [x] Created dev, feature, and main branches
+- [x] Added .gitignore and v1.0.0 tag
+- [x] Merged feature branch via Pull Request
+- [x] Merged dev branch into main via Pull Request
