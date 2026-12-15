@@ -29,4 +29,4 @@ https://github.com/Thulasi30-k/Elevate_lab_fourth_task
 - [x] Created dev, feature, and main branches
 - [x] Added .gitignore and v1.0.0 tag
 - [x] Merged feature branch via Pull Request
-- [ ] Merged dev branch into main via Pull Request
+- [x] Merged dev branch into main via Pull Request
